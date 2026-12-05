@@ -1,0 +1,20 @@
+{
+  "name": "compress_pickle",
+  "package": "compress-pickle",
+  "version": "1.0.0",
+  "title": "مكتبة compress_pickle — مكتبة compress_pickle للغة APL للغة APL",
+  "description": "مكتبة compress_pickle للغة APL. كلمات عربية للغة APL تلف حزمة compress_pickle.",
+  "entry": "compress_pickle_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "compress-pickle"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "compress_pickle"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-compress_pickle"
+}
